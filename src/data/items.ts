@@ -1,0 +1,132 @@
+import { Item } from "../types/game";
+
+export const ITEMS: Record<string, Item> = {
+  traveler_blade: {
+    id: "traveler_blade",
+    name: "Weathered Shortsword",
+    category: "weapon",
+    slot: "weapon",
+    description:
+      "A plain steel blade nicked by borderland rain, balanced enough for reliable parries.",
+    bonuses: { strength: 1 },
+    value: 15,
+  },
+  silver_dagger: {
+    id: "silver_dagger",
+    name: "Silver-Edged Dagger",
+    category: "weapon",
+    slot: "weapon",
+    description:
+      "Etched with bellfoundry runes that bite cleanly through spectral and thorny hides.",
+    bonuses: { agility: 2, strength: 1 },
+    value: 45,
+  },
+  sunforged_halberd: {
+    id: "sunforged_halberd",
+    name: "Vael's Sunforged Blade",
+    category: "weapon",
+    slot: "weapon",
+    description:
+      "Masterwork bronze-inlaid steel tempered in the Bellfoundry heart-hearth.",
+    bonuses: { strength: 3, wit: 1 },
+    value: 85,
+  },
+  leather_jerkin: {
+    id: "leather_jerkin",
+    name: "Warden's Coat",
+    category: "armor",
+    slot: "armor",
+    description: "Waxed wool and boiled leather that turns briars and glancing blows.",
+    bonuses: { armor: 2 },
+    value: 20,
+  },
+  foundry_mail: {
+    id: "foundry_mail",
+    name: "Bellmetal Hauberk",
+    category: "armor",
+    slot: "armor",
+    description: "Supple linked rings cast from resonant bell-bronze.",
+    bonuses: { armor: 4, strength: 1 },
+    value: 75,
+  },
+  archivist_satchel: {
+    id: "archivist_satchel",
+    name: "Astronomer's Astrolabe",
+    category: "relic",
+    slot: "relic",
+    description:
+      "A pocket brass instrument whose nested rings still align to the fractured Spire.",
+    bonuses: { wit: 2 },
+    value: 50,
+  },
+  sunstone_lantern: {
+    id: "sunstone_lantern",
+    name: "Sunstone Lantern",
+    category: "relic",
+    slot: "relic",
+    description:
+      "Holds an ember of perpetual amber light. Wards off shadow-spawn and reveals hidden script.",
+    bonuses: { wit: 1, agility: 1 },
+    value: 60,
+  },
+  moonpetal_salve: {
+    id: "moonpetal_salve",
+    name: "Moonpetal Salve",
+    category: "consumable",
+    description: "Cool silver-leaf ointment that knits wounds and neutralizes marsh venom.",
+    healHp: 10,
+    cureEffectId: "poisoned",
+    value: 18,
+    usableInCombat: true,
+    usableOutOfCombat: true,
+  },
+  amber_tonic: {
+    id: "amber_tonic",
+    name: "Spiced Amber Tonic",
+    category: "consumable",
+    description: "Warm herbal draught brewed in Bellfoundry Market. Restores Stamina and focus.",
+    restoreStamina: 7,
+    healHp: 4,
+    grantEffect: {
+      id: "inspired",
+      name: "Lantern's Warmth",
+      kind: "buff",
+      description: "+1 to all attribute checks for 4 turns.",
+      duration: 4,
+      statMod: { strength: 1, agility: 1, wit: 1 },
+    },
+    value: 22,
+    usableInCombat: true,
+    usableOutOfCombat: true,
+  },
+  iron_key: {
+    id: "iron_key",
+    name: "Watchtower Iron Key",
+    category: "quest",
+    description: "A heavy cold-iron key stamped with the twin-owl crest of the old border guard.",
+    value: 0,
+  },
+  ossary_seal: {
+    id: "ossary_seal",
+    name: "Resonant Bell Clapper",
+    category: "quest",
+    description:
+      "A hand-forged bronze clapper inscribed with harmonic wards needed to silence the Ossuary.",
+    value: 0,
+  },
+  clockwork_sigil: {
+    id: "clockwork_sigil",
+    name: "Astral Clockwork Sigil",
+    category: "quest",
+    description:
+      "A glowing crystalline gear recovered from the Crypts—the missing keystone of the Astral Spire.",
+    value: 0,
+  },
+  briar_thorn: {
+    id: "briar_thorn",
+    name: "Heartwood Briar Spine",
+    category: "quest",
+    description: "Proof of the Briar Stalker's defeat along the sunken causeway.",
+    value: 25,
+  },
+};

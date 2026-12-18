@@ -1,0 +1,8 @@
+{
+  "name": "Ashenvale Chronicles",
+  "description": "A branching text adventure RPG with dice-driven skill checks, turn-based narrative combat, inventory, quest journal, interactive node map, and AI-assisted narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
